@@ -1,0 +1,6 @@
+{
+  "name": "BERBERO",
+  "description": "BERBERO — Şanlıurfa geneli berber ve kuaför keşfi, anında randevu alma, müşteri değerlendirme ve salon yönetim platformu",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
